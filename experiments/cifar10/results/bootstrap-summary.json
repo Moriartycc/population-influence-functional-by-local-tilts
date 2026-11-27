@@ -1,0 +1,59 @@
+{
+  "sample_images": 50000,
+  "classes": 10,
+  "features": 512,
+  "intercept": false,
+  "C": 8,
+  "ridge_in_mean_loss": 2.5e-06,
+  "aggregation": "sum of 10 classwise relative effects / sqrt(10)",
+  "bootstrap_replicates": 1000,
+  "images_per_draw": 50000,
+  "bootstrap": "ordinary full image-level pairs resampling",
+  "feature_extractor": "frozen",
+  "seed": 20261127,
+  "generator": "PCG64(SeedSequence([seed, zero_based_draw]))",
+  "nominal_level": 0.9,
+  "quantile": "linear",
+  "center": [
+    0.5281466638584295,
+    0.23797301603141338
+  ],
+  "radius": 0.151434296736606,
+  "bootstrap_draws_inside": 900,
+  "radius_mc_interval_95": [
+    0.14708028375563725,
+    0.15944889927972714
+  ],
+  "point_maximizers": [
+    "deer",
+    "deer"
+  ],
+  "bootstrap_max_gradient": 2.99367824400812e-13,
+  "bootstrap_max_relative_solve_residual": 1.9997169353407012e-08,
+  "bootstrap_maximizer_counts": {
+    "angular": {
+      "plane": 0,
+      "car": 0,
+      "bird": 157,
+      "cat": 21,
+      "deer": 637,
+      "dog": 149,
+      "frog": 0,
+      "horse": 0,
+      "ship": 0,
+      "truck": 36
+    },
+    "radial": {
+      "plane": 0,
+      "car": 1,
+      "bird": 114,
+      "cat": 90,
+      "deer": 539,
+      "dog": 84,
+      "frog": 2,
+      "horse": 11,
+      "ship": 0,
+      "truck": 159
+    }
+  }
+}

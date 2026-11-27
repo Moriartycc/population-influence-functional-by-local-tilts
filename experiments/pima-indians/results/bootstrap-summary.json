@@ -1,0 +1,75 @@
+{
+  "data_sha256": "698c203a14aa31941d2251175330c9199f3ccdb31597abbba2a3e35416257a72",
+  "patients": 768,
+  "predictors": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "median_imputed": [
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI"
+  ],
+  "coefficient_order": [
+    "intercept",
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "coefficients": [
+    -0.8599470856742497,
+    0.4192222518920716,
+    1.1490385215051895,
+    -0.11249012567939969,
+    0.030834828519288697,
+    -0.10024670654823055,
+    0.645895017323522,
+    0.28953291928742847,
+    0.1531611489460165
+  ],
+  "C": 8.0,
+  "ridge_in_mean_loss": 0.00016276041666666666,
+  "mass_budget": 0.2,
+  "intervals": 656,
+  "maximizers": {
+    "angular": {
+      "age_min": 55,
+      "age_max": 81,
+      "patients": 54,
+      "angular": 0.13999538353716703,
+      "radial": 0.011713658740701604
+    },
+    "radial": {
+      "age_min": 42,
+      "age_max": 62,
+      "patients": 151,
+      "angular": 0.102287309568464,
+      "radial": 0.10744378753397262
+    }
+  },
+  "bootstrap_replicates": 768,
+  "bootstrap_sample_size": 768,
+  "generator": "NumPy PCG64",
+  "seed": 20261126,
+  "nominal_level": 0.9,
+  "quantile": "linear",
+  "center": [
+    0.13999538353716703,
+    0.10744378753397262
+  ],
+  "radius": 0.07667056255817395,
+  "bootstrap_draws_inside": 691
+}
