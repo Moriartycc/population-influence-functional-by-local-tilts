@@ -1,4 +1,4 @@
-# Figure 3. Class tilts on frozen CIFAR-10 features
+# Figure 4. Class tilts on frozen CIFAR-10 features
 
 Run `python reproduce.py 3` from the repository root to render the four paper panels from the estimates and bootstrap pairs in [results/](results/). To regenerate the inputs and refit the classifier, use the procedure below.
 

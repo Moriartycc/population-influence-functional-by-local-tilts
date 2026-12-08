@@ -1,12 +1,12 @@
 # One- and two-interval tilts in simulated mean estimation
 
-Figure 1 uses `Y = X²` with density `2|x|/(1 + κ²)` for `X` on `[−κ, 1]` and `κ = 0.96`. For each mass budget, we maximize the centered influence over one interval or a union of two intervals. The empirical mass constraint counts all occurrences of a value in each bootstrap sample. The [population calculation](asymmetric_design.py) uses the coordinate `w = x|x|`, and the [empirical calculation](empirical_intervals.h) searches sorted observations.
+Paper Figure 2 (arXiv v1) uses `Y = X²` with density `2|x|/(1 + κ²)` for `X` on `[−κ, 1]` and `κ = 0.96`. For each mass budget, we maximize the centered influence over one interval or a union of two intervals. The empirical mass constraint counts all occurrences of a value in each bootstrap sample. The [population calculation](asymmetric_design.py) uses the coordinate `w = x|x|`, and the [empirical calculation](empirical_intervals.h) searches sorted observations.
 
-The [coverage table](results/coverage.csv) records 10,000 trials at each of four sample sizes and 20 mass budgets. Each trial uses `n` ordinary bootstrap resamples of size `n`. Figure 1.(c) uses a separate sample of size 2,500 at mass budget 0.15. The joint 90% set uses the empirical 90th percentile of the bootstrap distances.
+The [coverage table](results/coverage.csv) records 10,000 trials at each of four sample sizes and 20 mass budgets. Each trial uses `n` ordinary bootstrap resamples of size `n`. Figure 2(c) uses a separate sample of size 2,500 at mass budget 0.15. The joint 90% set uses the empirical 90th percentile of the bootstrap distances.
 
 ## Render from saved results
 
-From this directory, run `python plot_rerun.py results output`.
+From the repository root, run `python reproduce.py 1`. From this directory, run `python plot_rerun.py results output`.
 
 ## Run the simulation
 

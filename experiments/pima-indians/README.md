@@ -1,6 +1,6 @@
-# Figure 2. Age-interval tilts in ridge-logistic regression
+# Figure 3. Age-interval tilts in ridge-logistic regression
 
-The paper fits a ridge-logistic model to 768 patients. It searches age intervals containing at most 20% of the sample, then repeats the fit and the interval search in each of 768 patient bootstrap samples. To render Figure 2 from the published aggregate results, run `python reproduce.py 2` from the repository root. The weighted-refit PDF contains both the angular and radial plots.
+The paper fits a ridge-logistic model to 768 patients. It searches age intervals containing at most 20% of the sample, then repeats the fit and the interval search in each of 768 patient bootstrap samples. To render Figure 3 from the published aggregate results, run `python reproduce.py 2` from the repository root. The weighted-refit PDF contains both the angular and radial plots.
 
 ## Prepare the input for a fresh run
 

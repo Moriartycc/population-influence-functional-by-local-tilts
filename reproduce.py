@@ -1,4 +1,4 @@
-"""Render Figures 1–3 from the saved estimates and bootstrap results."""
+"""Render paper Figures 2–4 (arXiv v1) from the saved estimates and bootstrap results."""
 import argparse
 from pathlib import Path
 import subprocess
@@ -14,7 +14,8 @@ EXPERIMENTS = {
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("figure", choices=["all", *EXPERIMENTS], default="all", nargs="?")
+    parser.add_argument("figure", choices=["all", *EXPERIMENTS], default="all", nargs="?",
+                        help="experiment ID: 1, 2, and 3 render paper Figures 2, 3, and 4")
     parser.add_argument("--output-dir", type=Path,
                         help="write one subdirectory per experiment under this directory")
     args = parser.parse_args()
@@ -24,7 +25,7 @@ def main():
         folder = experiments / name
         output = args.output_dir / name if args.output_dir else folder / "output"
         subprocess.run([sys.executable, folder / script, folder / "results", output], check=True)
-        print(f"Figure {number} written to {output}", flush=True)
+        print(f"Paper Figure {int(number) + 1} written to {output}", flush=True)
 
 
 if __name__ == "__main__":
